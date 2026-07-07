@@ -1,0 +1,4 @@
+.DS_Store
+results.jtl
+jmeter.log
+load_test_report/
